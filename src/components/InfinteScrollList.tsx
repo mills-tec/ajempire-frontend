@@ -28,8 +28,8 @@ export interface InfiniteFeedProps<T> {
   errorComponent?: React.ReactNode;
   skeletonComponent?: React.ReactNode;
   endlessLoaderComponent?:
-    | React.ReactNode
-    | ((ref: (node: HTMLElement | null) => void) => React.ReactNode);
+  | React.ReactNode
+  | ((ref: (node: HTMLElement | null) => void) => React.ReactNode);
   className?: string;
   gridClassName?: string;
   skeletonCount?: number;
@@ -668,7 +668,7 @@ export function InfiniteFeed<T>({
 
       {hasNextPage &&
         (typeof endlessLoaderComponent === "function"
-          ? endlessLoaderComponent(() => {})
+          ? endlessLoaderComponent(() => { })
           : endlessLoaderComponent)}
     </div>
   );

@@ -344,7 +344,7 @@ export default function ProductDetailPage({
             <div className="lg:w-1/2 h-full space-y-8">
               <div className="space-y-4">
 
-                <div className="relative w-full h-[20rem] lg:h-[38rem] rounded-sm overflow-clip bg-gray-100">
+                <div className="relative w-full h-[30rem] lg:h-[38rem] rounded-sm overflow-clip bg-gray-100">
                   {mediaLayers.map((layer) => {
                     const isVisible = layer.src === visibleSrc;
                     return layer.type === "image" ? (
@@ -356,7 +356,7 @@ export default function ProductDetailPage({
                         alt={item.name}
                         fill
                         priority={layer.src === defaultCoverItem.src}
-                        className={`object-cover transition-opacity duration-150 ${isVisible ? "opacity-100" : "opacity-0"
+                        className={`object-contain transition-opacity duration-150 ${isVisible ? "opacity-100" : "opacity-0"
                           }`}
                         onLoad={() => markMediaLoaded(layer.src)}
                       />
